@@ -93,21 +93,19 @@ h1 { font-size: clamp(34px, 7vw, 52px); line-height: 1.08; letter-spacing: -0.03
 .note { color: var(--muted); font-size: 14px; margin-top: 14px; }
 
 /* Botones de las tiendas */
-.stores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; }
-.badge { display: inline-block; transition: transform .15s ease; }
-.badge:hover { transform: translateY(-2px) scale(1.03); }
-.badge img { display: block; height: 54px; width: auto; }
+.stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .store {
-  display: inline-flex; flex-direction: row; align-items: center; gap: 12px;
-  min-width: 176px; padding: 10px 22px; border-radius: 14px;
-  background: var(--text); color: var(--bg); text-decoration: none; line-height: 1.15;
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 10px 20px 10px 16px; border-radius: 14px;
+  background: #111214; color: #fff; text-decoration: none; line-height: 1.15;
+  box-shadow: 0 6px 16px rgba(0,0,0,.18);
   transition: transform .15s ease, box-shadow .2s ease;
 }
-.store:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 10px 24px color-mix(in srgb, var(--text) 25%, transparent); }
+.store:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,.25); }
+.store-icon { width: 26px; height: 26px; flex: none; object-fit: contain; }
 .store-text { display: flex; flex-direction: column; align-items: flex-start; }
-.store-icon { width: 26px; height: 26px; flex: none; }
-.store-small { font-size: 12px; opacity: .8; }
-.store-big { font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+.store-small { font-size: 11px; opacity: .8; }
+.store-big { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
 .note a { color: var(--muted); }
 
 /* Bloques */
